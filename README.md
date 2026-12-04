@@ -110,7 +110,7 @@ activity_main.XML
 ```
 
 ## OUTPUT
-
+<img width="387" height="765" alt="Screenshot 2026-12-04 092754" src="https://github.com/user-attachments/assets/b261a38d-30bd-4e66-8419-75bb79981747" />
 
 
 
